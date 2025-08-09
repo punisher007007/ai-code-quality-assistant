@@ -1,0 +1,9 @@
+celery==5.3.4
+redis==5.0.1
+gitpython==3.1.40
+httpx==0.25.2
+pydantic==2.5.0
+sarif-om==1.0.4
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+python-jose[cryptography]==3.3.0
